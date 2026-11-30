@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "signals": {
     "QQQ_emergency": false,
     "SPY_emergency": false,
@@ -8,7 +8,7 @@
     "haa_signal_month": "2026-11",
     "rotation_3of5_signal": "PDBC 40%, VGK 40%, QLD 20%",
     "rotation_3of5_signal_month": "2026-11",
-    "sp_stair_signal": "off",
+    "sp_stair_signal": "partial",
     "spy_switch_signal": "QQQ",
     "spy_switch_signal_base": "QQQ",
     "sqqq_overextension_signal": "normal"
