@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "signals": {
     "QQQ_emergency": false,
     "SPY_emergency": false,
     "golden_ratio_signal": false,
-    "haa_signal": "PDBC 25%, SSO 25%, EFO 25%, UWM 25%",
-    "haa_signal_month": "2026-11",
-    "rotation_3of5_signal": "PDBC 40%, VGK 40%, QLD 20%",
-    "rotation_3of5_signal_month": "2026-11",
+    "haa_signal": "BIL 100%",
+    "haa_signal_month": "2026-12",
+    "rotation_3of5_signal": "PDBC 40%, BIL 40%, URE 20%",
+    "rotation_3of5_signal_month": "2026-12",
     "sp_stair_signal": "partial",
     "spy_switch_signal": "QQQ",
     "spy_switch_signal_base": "QQQ",
